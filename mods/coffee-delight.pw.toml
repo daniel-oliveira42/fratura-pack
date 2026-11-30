@@ -1,0 +1,13 @@
+name = "Coffee Delight"
+filename = "CoffeeDelight-Forge-1.20.1-1.5-Fix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jn1HiMrY/versions/BagpCzde/CoffeeDelight-Forge-1.20.1-1.5-Fix.jar"
+hash-format = "sha512"
+hash = "fe461b6ad4c0a96d222a27412f8514040df8e35a02e9eacc3eb61d0f2798b283c2e0a42407e2680917709c47f1154dc693a55a78c41961ca69eabef80ccfa851"
+
+[update]
+[update.modrinth]
+mod-id = "jn1HiMrY"
+version = "BagpCzde"

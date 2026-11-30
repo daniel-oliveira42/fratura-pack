@@ -1,0 +1,13 @@
+name = "Server Login"
+filename = "serverlogin-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HaOHFq81/versions/hfNV8isR/serverlogin-1.0.3.jar"
+hash-format = "sha512"
+hash = "de44c93946b2f08b6edc36fdc95a6832d64b3c5e42f64a2d71f995363b1600ac4b48452bf64eedd54a005e9379c6dbf551efe75ac11b3a5d55eec186c95f9a40"
+
+[update]
+[update.modrinth]
+mod-id = "HaOHFq81"
+version = "hfNV8isR"
