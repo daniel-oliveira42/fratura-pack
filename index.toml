@@ -296,7 +296,7 @@ metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "b8c7497acbf4890b4609b6b20de7affdd3482fc99af975d9ff6b29c075e1d8a7"
+hash = "8a72c34f31d93ad7b952a2bcc3f3714c29ddf4d8b34b484135cddd66fdb83f3f"
 metafile = true
 
 [[files]]
@@ -321,6 +321,11 @@ metafile = true
 [[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "29068859ba1ef7215264705703de009d57730c059ad963ec5d54bedfa65c5861"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "ea509d33d41d755192ff201ccc5bd4c8e9afd9975867558aae674b7de2992568"
 metafile = true
 
 [[files]]
