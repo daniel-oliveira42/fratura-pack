@@ -110,6 +110,25 @@ ServerEvents.recipes(event => {
     ]
   }).id('servidorcore:crushing/tuff_sem_zinco')
 
+  // 0.8.4: bauxita so no Leste. A Excavator do IE tiraria minerio de aluminio da veia "laterite" em qualquer lugar
+  // (ela nao passa pela loot table, entao o GLM regional nao ve). A veia volta sem o aluminio: so ferro (e titanio se existir).
+  event.remove({ id: 'immersiveengineering:mineral/laterite' })
+  event.custom({
+    type: 'immersiveengineering:mineral_mix',
+    dimensions: ['minecraft:overworld'],
+    fail_chance: 0.05,
+    ores: [
+      { chance: 0.9, output: { tag: 'forge:ores/iron' } },
+      { chance: 0.1, output: { item: 'minecraft:clay' } }
+    ],
+    spoils: [
+      { chance: 0.2, output: { item: 'minecraft:gravel' } },
+      { chance: 0.5, output: { item: 'minecraft:cobblestone' } },
+      { chance: 0.3, output: { item: 'minecraft:cobbled_deepslate' } }
+    ],
+    weight: 20
+  }).id('servidorcore:mineral/laterite_sem_bauxita')
+
   // R-23: Abobora Recheada sai da panela e vira receita de bancada (mesmos ingredientes + a abobora).
   // R-23 (rodada 2): remove por TIPO + SAIDA, pega variantes de outros mods/datapacks tambem.
   event.remove({ type: 'farmersdelight:cooking', output: 'farmersdelight:stuffed_pumpkin_block' })

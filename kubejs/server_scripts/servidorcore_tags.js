@@ -46,6 +46,7 @@ ServerEvents.tags('item', event => {
 
   // ---------------------------------------------------------------- Agronomo & Mestre Cuca
   event.add('servidorcore:classe/agronomo', [
+    'farmersdelight:cooking_pot', // 0.8.2: a panela e da Doutrina (decisao do Daniel, 01/12)
     'farmersdelight:roast_chicken_block',
     'farmersdelight:stuffed_pumpkin_block',
     'farmersdelight:honey_glazed_ham_block',
@@ -150,9 +151,14 @@ ServerEvents.tags('block', event => {
   ])
 
   // Minerio regional (R-01): o GLM do ServidorCore troca o drop por pedregulho fora do quadrante
-  // e fora do Overworld. Zinco so no Norte (decidido pelo Daniel em 2026-11-30).
+  // e fora do Overworld. Zinco so no Norte (decidido pelo Daniel em 2026-11-30); bauxita so no Leste (0.8.4).
   event.add('servidorcore:minerio/norte', [
     'create:zinc_ore',
     'create:deepslate_zinc_ore'
+  ])
+  // 0.8.4: bauxita (minerio de aluminio do IE) so no Leste. O cobre rico do Norte e regra a parte (GLM minerio_rico).
+  event.add('servidorcore:minerio/leste', [
+    'immersiveengineering:ore_aluminum',
+    'immersiveengineering:deepslate_ore_aluminum'
   ])
 })

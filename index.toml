@@ -9,28 +9,74 @@ file = "config/lightmanscurrency-common.txt"
 hash = "b6a91bd8884c866ae7036b8acee7df9157bd5ec3b52fd16f93e4692805c1fc0a"
 
 [[files]]
+file = "config/supplementaries-client.toml"
+hash = "f8f3f6f4322734967f007182f2637e92fa3a3f1b4b4e402e78eb250717986335"
+preserve = true
+
+[[files]]
 file = "defaultconfigs/create-server.toml"
 hash = "d06f87ae4a4b14c8e006746a28f97ed39504370ed2515e8e30de7c3b2b8eb6ee"
+
+[[files]]
+file = "defaultconfigs/ftbchunks-world.snbt"
+hash = "c6407ece6670414586b1affa2de583022aebf3a1a1b14ebd8154508c079c2c9f"
 
 [[files]]
 file = "defaultconfigs/toms_storage-server.toml"
 hash = "8bab1a36ea662d1d87a27fc9ceb5d8bd0bf87043dd054cc7e2e7eae80d270807"
 
 [[files]]
-file = "kubejs/server_scripts/fratura_fechaduras.js"
-hash = "6d267f0243b83b2d98cace4ebf905c853e01ae9edbb281c525697e086b703b42"
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "2f2e0e07ffda4c6f6577f30d2f1ada4fd05f44f5ec88ae419b442ed8551decd2"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/pt_br.json"
+hash = "2f2e0e07ffda4c6f6577f30d2f1ada4fd05f44f5ec88ae419b442ed8551decd2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/areia_quartzo.png"
+hash = "492ef6c0ffcf0080671776a4901100a15158f6e9e78fac819de44b6cc7cb5e72"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_arcano.png"
+hash = "b27128e51a3af17df98c586774d8aab524bf82ff94ec2ef3c2a1cb7d8f13b5fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_eter_bruto.png"
+hash = "856ae6ac7415ec40d2f99e3cf6d77b482de3f5ca4a058af777692f0ced306159"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/estilhaco_eter.png"
+hash = "70aeae2da5c6569e3e6de7f20d5b4eb3c652a4003aa99760d724c9fe9983e510"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/quartzo_refinado.png"
+hash = "82cb856aba07ee56f9ae43a0a696a51b0a34864e5de04d5880a1431220c6f3a7"
+
+[[files]]
+file = "kubejs/server_scripts/fratura_conteudo.js"
+hash = "350cccd638c2a48e2283f0c31dd034660b8c717fd2d168c8994c3b9547148561"
 
 [[files]]
 file = "kubejs/server_scripts/servidorcore_receitas.js"
-hash = "465f0083f46d5e1cc8b783e6d7e2a70381b3da3b9d0084b471429f7cd8dc68a3"
+hash = "7059fba8a5f772ef97f4c9083d623ea23e4e2860b059c86174e6a72b920ce804"
 
 [[files]]
 file = "kubejs/server_scripts/servidorcore_tags.js"
-hash = "18151db987a980039817e93c46b30434c859c4cd21a1963583f6fa7875f3d6e2"
+hash = "6aefa9e94caaf2af640d724b02436d97f14e6c001f1a6761248cf177c324ca1c"
+
+[[files]]
+file = "kubejs/startup_scripts/fratura_itens.js"
+hash = "b44e608e31d1ec60bba042ee1827e9a6a9d48e704857ab5f5da3d12fdc0502c1"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "0cbc4b2c6b58b7a94f030ae84f18057e5dc78a17bad429f40b8884926a6ab233"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "793693a85f3c87d4e899ee0c58deabc53690bf5a70f17343f28fd5063ce8a1e1"
 metafile = true
 
 [[files]]
@@ -79,6 +125,11 @@ hash = "3e609541e8a3f708aecc18e8c5ae65b9d874662a6264a7ca05d6981f6484dd3e"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "4063abe583282834b2f78e3b3e6b9ee4d231a680f74c020e405a4ef196f21ee4"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "c13a9000148ee786906c815c6218fad32497e9b71853614d78a8ebff5077af76"
 metafile = true
@@ -96,6 +147,16 @@ metafile = true
 [[files]]
 file = "mods/diet.pw.toml"
 hash = "e83fca1fae930c9513c107527d4618a8832f8b9e779e1d50b1e63e148073f83d"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "f27d83c5464f9c55bc281b1b3a9aba3e4dca0cdf928ea801839c52cb8ed61245"
 metafile = true
 
 [[files]]
@@ -159,6 +220,11 @@ hash = "7114ccae5b5e06a0a4ce4e43293f66729e896078db7764d0198c4b8b79ade3ad"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "242b2b9823ba317e9eea9f811ed83e497fbc6bf4e841036e331ef1c0dbec6f28"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
 metafile = true
@@ -199,6 +265,11 @@ hash = "0b3e34715f20c9f0d6d19aa043c3a53c5d3bc70a977da2fdf1651bf5c9b72fb3"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
+metafile = true
+
+[[files]]
 file = "mods/nethers-delight.pw.toml"
 hash = "a1d3b1b3f1a9ec557cbe63ea70dfc6f7048312ae5f807a7f0ebaa3278dcef594"
 metafile = true
@@ -224,13 +295,18 @@ hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "b8c7497acbf4890b4609b6b20de7affdd3482fc99af975d9ff6b29c075e1d8a7"
+metafile = true
+
+[[files]]
 file = "mods/secret-rooms-unofficial.pw.toml"
 hash = "275f2f3bce1903fb68542c7d2add695fd86c27571345107aca75960c3d0d08bb"
 metafile = true
 
 [[files]]
-file = "mods/servidorcore-0.5.1.jar"
-hash = "84c03dfc1f674e33fa5ccc19e11e60f6bfd4b315ce368f55e8cdb2f211591d75"
+file = "mods/servidorcore-0.8.6.jar"
+hash = "9dc9360d16c4db5b976fb58232c82e897717a22374e19c184d0301e2d30762a7"
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
@@ -245,11 +321,6 @@ metafile = true
 [[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "29068859ba1ef7215264705703de009d57730c059ad963ec5d54bedfa65c5861"
-metafile = true
-
-[[files]]
-file = "mods/simply-tooltips.pw.toml"
-hash = "58b6c58f8c7b8886048fd2028079d4a58162b4ca9bdc997882d2f8ae1be6aabb"
 metafile = true
 
 [[files]]

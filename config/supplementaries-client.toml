@@ -1,0 +1,4 @@
+# Cronicas da Fratura: o mundo da temporada e novo, entao nao ha blocos antigos a perder sem o Amendments.
+# Desliga so a tela de aviso "Amendments is not installed". O resto da config o jogo completa sozinho.
+[general]
+	no_amendments_screen = true
