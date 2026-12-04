@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/servidorcore-0.9.0.jar"
-hash = "c7cf5867fc87ab03e04653484ea00ede82aa8bff3a3997f5910cd796bbe84faf"
+hash = "335143a35ef2ec8db87c5397f82a4bc1cd45e9984c76956ae91fe6d981dfb03c"
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
