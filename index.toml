@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".nojekyll"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "LEIAME.md"
 hash = "325501f9dbcbe02f1044728bbe8c7623ec44afb61a0872bb42319cb92e570e21"
+
+[[files]]
+file = "config/jade/server-plugin-overrides.json"
+hash = "8727b41826720fd97d8a00c6e96e9d303df5b33df3bcb00d325b72e235c7d0bb"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
@@ -24,6 +32,18 @@ hash = "c6407ece6670414586b1affa2de583022aebf3a1a1b14ebd8154508c079c2c9f"
 [[files]]
 file = "defaultconfigs/toms_storage-server.toml"
 hash = "8bab1a36ea662d1d87a27fc9ceb5d8bd0bf87043dd054cc7e2e7eae80d270807"
+
+[[files]]
+file = "kubejs/assets/immersivepetroleum/lang/en_us.json"
+hash = "74b4307f93ed764749c59349ce6288dd8d4da849fb1aea3588751c4e9504773a"
+
+[[files]]
+file = "kubejs/assets/immersivepetroleum/lang/pt_br.json"
+hash = "c887fc436bfaa6275a74871ee9e007875c4af3b919964291668f616ccf93f4e9"
+
+[[files]]
+file = "kubejs/assets/immersivepetroleum/manual/pt_br/derrick.txt"
+hash = "c03da7e9a5a895b64a274dccff3c572fb824e64a1f8408822c037aa1534a7c94"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -52,6 +72,22 @@ hash = "70aeae2da5c6569e3e6de7f20d5b4eb3c652a4003aa99760d724c9fe9983e510"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/quartzo_refinado.png"
 hash = "82cb856aba07ee56f9ae43a0a696a51b0a34864e5de04d5880a1431220c6f3a7"
+
+[[files]]
+file = "kubejs/assets/lightmanscurrency/lang/pt_br.json"
+hash = "f3766a6cb71e43e01c31cd8f3964bc5ccfad18aef8c6efa4581468e6c0807b90"
+
+[[files]]
+file = "kubejs/client_scripts/fratura_jei.js"
+hash = "9ad77453d6c77f5653f3c67282d6bebb3860dec5a5d48d538863969cdf9b7690"
+
+[[files]]
+file = "kubejs/data/nethersdelight/loot_modifiers/chopping_leather.json"
+hash = "81d79fdfc511e80aba3ab984025d67623998397fa7f43edc2f15db46801f036c"
+
+[[files]]
+file = "kubejs/data/nethersdelight/loot_modifiers/chopping_string.json"
+hash = "aa08932d7e997a595bf0dcfc285a3768e5d94e562bd9445c97b7d041e9fda586"
 
 [[files]]
 file = "kubejs/server_scripts/fratura_conteudo.js"
@@ -95,8 +131,18 @@ hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "1599ebabb22728593c4d499bc14f17541af15e4d54eb0121a32ca73e270e0824"
+metafile = true
+
+[[files]]
 file = "mods/canary.pw.toml"
 hash = "14481081a9e233f4ba57df8a77ce028184818143eae1c73b60749ea482c912e9"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "7eac00def4395b62dc85d04a9f52e022736404fd44c1cd11b052fdab127ec7cb"
 metafile = true
 
 [[files]]
@@ -152,6 +198,11 @@ metafile = true
 [[files]]
 file = "mods/embeddium.pw.toml"
 hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "60c712cc541a109ebef9675bb441ef20d79eeee8b0395ee28e5e15cce2947223"
 metafile = true
 
 [[files]]
@@ -220,6 +271,16 @@ hash = "7114ccae5b5e06a0a4ce4e43293f66729e896078db7764d0198c4b8b79ade3ad"
 metafile = true
 
 [[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "e87e55d35c6a335f35329b1356c8c40589f6b955b4933614f03d6c8b747f1476"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "2088fdf5f304ba072df405b15aedceb94ed6844e6c244ca6472c5ef40c996b78"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "242b2b9823ba317e9eea9f811ed83e497fbc6bf4e841036e331ef1c0dbec6f28"
 metafile = true
@@ -237,6 +298,11 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "5a98133891a72e041e37bc235e86d495e488387f1628fc1377e6b5169dfbb8bd"
 metafile = true
 
 [[files]]
@@ -305,8 +371,8 @@ hash = "275f2f3bce1903fb68542c7d2add695fd86c27571345107aca75960c3d0d08bb"
 metafile = true
 
 [[files]]
-file = "mods/servidorcore-0.8.6.jar"
-hash = "9dc9360d16c4db5b976fb58232c82e897717a22374e19c184d0301e2d30762a7"
+file = "mods/servidorcore-0.9.0.jar"
+hash = "c7cf5867fc87ab03e04653484ea00ede82aa8bff3a3997f5910cd796bbe84faf"
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"

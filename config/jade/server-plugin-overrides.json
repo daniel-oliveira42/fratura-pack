@@ -1,0 +1,17 @@
+{
+  "minecraft": {
+    "item_storage": false,
+    "lectern": false,
+    "redstone": false,
+    "mob_spawner": false,
+    "chiseled_bookshelf": false,
+    "command_block": false
+  },
+  "supplementaries": {
+    "safe": false,
+    "present": false
+  },
+  "jade": {
+    "coordinates": false
+  }
+}

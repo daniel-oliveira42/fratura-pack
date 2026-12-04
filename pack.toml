@@ -1,12 +1,12 @@
 name = "Cronicas da Fratura"
 author = "Daniel"
-version = "0.8.7"
+version = "0.9.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4b7c310407a42e62d4582f0d13cdc6e32554e1399438436fd8f6f03560c64b23"
+hash = "4cbdc8ceb4e9b34b622c3076a578f210d7e044a5d62d52f03508a9c979ac8c67"
 
 [versions]
 forge = "47.4.10"

@@ -1,0 +1,16 @@
+Torre de Perfuração (Derrick)
+Um poço no Sul
+<&derrick0>
+A Torre de Perfuração abre poços até os <link;immersivepetroleum:reservoir;§o§nreservatórios§r> que ficam abaixo da rocha-mãe. Ela não é um item: é uma estrutura de 5 × 8 × 5 que você ergue bloco a bloco, como mostra a imagem, e depois forma batendo com o Martelo de Engenheiro no único bloco de Engenharia Leve.<np>
+§lNas Crônicas da Fratura§r
+- Só a Doutrina do Engenheiro Industrial coloca os blocos de engenharia e forma a estrutura.
+- O andaime e a cerca de aço pedem a Era 3.
+- A Companhia só concede poços no quadrante §lSul§r. Fora dele o martelo recusa e avisa o motivo.
+- Refinar, guardar e usar o combustível pode em qualquer lugar.<np>
+§lComo montar sem errar§r
+Fabrique um <link;immersivepetroleum:projector;§o§nProjetor de Estruturas§r>, escolha "Derrick" na lista e trave o holograma no chão. Ele mostra cada bloco no lugar certo. Depois use o martelo no bloco de Engenharia Leve.
+
+O fluido entra pela porta azul e o petróleo sai pela porta laranja. Os canos de perfuração entram à mão. Um sinal de redstone no painel pausa a perfuração.<np>
+A perfuração tem duas fases. Acima da rocha-mãe a torre reforça os canos com <link;immersiveengineering:mixer;§o§nconcreto líquido§r>. Na rocha-mãe ela troca o concreto por água de resfriamento e perfura até os alvos escolhidos na interface. Não perfure abaixo do nível da água.
+
+Quando a pressão do reservatório zera, troque a torre por uma <link;immersivepetroleum:pumpjack;§o§nBomba de Vareta§r>.

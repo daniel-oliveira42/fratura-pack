@@ -1,0 +1,8 @@
+{
+  "block.immersivepetroleum.derrick": "Torre de Perfuração (Derrick)",
+  "block.immersivepetroleum.pumpjack": "Bomba de Vareta (Pumpjack)",
+  "block.immersivepetroleum.distillation_tower": "Torre de Destilação",
+  "block.immersivepetroleum.oiltank": "Tanque de Petróleo",
+  "item.immersivepetroleum.projector": "Projetor de Estruturas",
+  "item.immersivepetroleum.projector.specific": "Projetor: %s"
+}
